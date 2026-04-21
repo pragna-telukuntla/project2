@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Music Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+<body>
+    <!-- Animated Backdrop -->
+    <div class="backdrop">
+        <div class="symphony">User Hub</div>
+        <div class="vinyl-container">
+            <div class="vinyl"></div>
+            <div class="gramophone"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">Music Hub</div>
+            <div class="user-actions">
+                <button id="loginBtn" class="btn back-btn" onclick="loadLoginPage()">Login</button>
+                <button id="signupBtn" class="btn user-btn" onclick="loadLoginPage()">Sign Up</button>
+                <button id="profileBtn" class="btn admin-btn" style="display:none" onclick="loadUserPage()">Profile</button>
+                <button id="logoutBtn" class="btn admin-btn" style="display:none">Logout</button>
+                <button class="btn admin-btn" onclick="loadAdminPage()">Admin</button>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <h1>User Dashboard</h1>
+            <p>Manage your music library, playlists, and preferences</p>
+        </section>
+
+        <section class="user-content">
+            <div class="user-section">
+                <h2>Your Playlists</h2>
+                <div class="playlist-grid">
+                    <div class="playlist-card">
+                        <h3>Favorites</h3>
+                        <p>12 songs • 45 min</p>
+                        <button class="play-btn">Play All</button>
+                    </div>
+                    <div class="playlist-card">
+                        <h3>Workout Mix</h3>
+                        <p>8 songs • 32 min</p>
+                        <button class="play-btn">Play All</button>
+                    </div>
+                    <div class="playlist-card">
+                        <h3>Chill Vibes</h3>
+                        <p>15 songs • 58 min</p>
+                        <button class="play-btn">Play All</button>
+                    </div>
+                    <div class="playlist-card">
+                        <h3>Road Trip</h3>
+                        <p>20 songs • 1h 25min</p>
+                        <button class="play-btn">Play All</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="user-section">
+                <h2>Recently Played</h2>
+                <div class="recent-tracks">
+                    <div class="track-item">
+                        <span class="track-name">Summer Breeze</span>
+                        <span class="track-artist">Maria Johnson</span>
+                        <button class="play-small-btn">▶</button>
+                    </div>
+                    <div class="track-item">
+                        <span class="track-name">Midnight Drive</span>
+                        <span class="track-artist">The Night Owls</span>
+                        <button class="play-small-btn">▶</button>
+                    </div>
+                    <div class="track-item">
+                        <span class="track-name">Urban Dreams</span>
+                        <span class="track-artist">City Beats</span>
+                        <button class="play-small-btn">▶</button>
+                    </div>
+                    <div class="track-item">
+                        <span class="track-name">Golden Hours</span>
+                        <span class="track-artist">Sunset Sounds</span>
+                        <button class="play-small-btn">▶</button>
+                    </div>
+                    <div class="track-item">
+                        <span class="track-name">Ocean Waves</span>
+                        <span class="track-artist">Coastal Vibes</span>
+                        <button class="play-small-btn">▶</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="user-section">
+                <h2>Account Settings</h2>
+                <div class="settings">
+                    <div class="setting-item">
+                        <label>Email Notifications</label>
+                        <input type="checkbox" checked>
+                    </div>
+                    <div class="setting-item">
+                        <label>Auto-play next track</label>
+                        <input type="checkbox" checked>
+                    </div>
+                    <div class="setting-item">
+                        <label>Audio Quality</label>
+                        <select>
+                            <option>High (320kbps)</option>
+                            <option>Medium (192kbps)</option>
+                            <option>Low (128kbps)</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <label>Theme</label>
+                        <select>
+                            <option>Light</option>
+                            <option>Dark</option>
+                            <option>Auto</option>
+                        </select>
+                    </div>
+                    <button class="save-btn">Save Settings</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>User Dashboard • Music Hub &copy; 2024 • ENG IN 10/12/2005 10:50 PM</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

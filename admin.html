@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Music Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <!-- Animated Backdrop -->
+    <div class="backdrop">
+        <div class="symphony">Admin Panel</div>
+        <div class="vinyl-container">
+            <div class="vinyl"></div>
+            <div class="gramophone"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">Music Hub</div>
+            <div class="user-actions">
+                <button id="loginBtn" class="btn back-btn" onclick="loadLoginPage()">Login</button>
+                <button id="signupBtn" class="btn user-btn" onclick="loadLoginPage()">Sign Up</button>
+                <button id="profileBtn" class="btn admin-btn" style="display:none" onclick="loadUserPage()">Profile</button>
+                <button id="logoutBtn" class="btn admin-btn" style="display:none">Logout</button>
+                <button class="btn admin-btn active">Admin</button>
+                <button class="btn user-btn" onclick="loadUserPage()">User</button>
+                <button class="btn back-btn" onclick="goBack()">Back to Home</button>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <h1>Admin Panel</h1>
+            <p>Manage music content, users, and system settings</p>
+        </section>
+
+        <section class="admin-content">
+            <div class="admin-section">
+                <h2>Music Management</h2>
+                <div class="admin-cards">
+                    <div class="admin-card">
+                        <h3>Upload New Track</h3>
+                        <p>Add new music to the library and manage audio files</p>
+                        <button class="admin-action-btn">Upload Music</button>
+                    </div>
+                    <div class="admin-card">
+                        <h3>Manage Categories</h3>
+                        <p>Edit music categories, genres, and organize content</p>
+                        <button class="admin-action-btn">Manage Categories</button>
+                    </div>
+                    <div class="admin-card">
+                        <h3>Content Review</h3>
+                        <p>Review and approve new music submissions</p>
+                        <button class="admin-action-btn">Review Content</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <h2>User Management</h2>
+                <div class="user-stats">
+                    <div class="stat-card">
+                        <h3>Total Users</h3>
+                        <span class="stat-number">1,247</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Active Today</h3>
+                        <span class="stat-number">384</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>New This Week</h3>
+                        <span class="stat-number">56</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Premium Users</h3>
+                        <span class="stat-number">289</span>
+                    </div>
+                </div>
+                <button class="view-users-btn">View All Users</button>
+            </div>
+
+            <div class="admin-section">
+                <h2>Analytics & Reports</h2>
+                <div class="analytics">
+                    <div class="analytics-chart">
+                        <h4>Popular Genres This Month</h4>
+                        <div class="chart-bar">
+                            <span>Pop</span>
+                            <div class="bar" style="width: 80%"></div>
+                        </div>
+                        <div class="chart-bar">
+                            <span>Hip-Hop</span>
+                            <div class="bar" style="width: 65%"></div>
+                        </div>
+                        <div class="chart-bar">
+                            <span>Jazz</span>
+                            <div class="bar" style="width: 45%"></div>
+                        </div>
+                        <div class="chart-bar">
+                            <span>Electronic</span>
+                            <div class="bar" style="width: 55%"></div>
+                        </div>
+                        <div class="chart-bar">
+                            <span>Rock</span>
+                            <div class="bar" style="width: 40%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <h2>System Settings</h2>
+                <div class="system-settings">
+                    <div class="setting-row">
+                        <label>Maintenance Mode</label>
+                        <input type="checkbox">
+                    </div>
+                    <div class="setting-row">
+                        <label>Auto-backup Frequency</label>
+                        <select>
+                            <option>Daily</option>
+                            <option>Weekly</option>
+                            <option>Monthly</option>
+                        </select>
+                    </div>
+                    <div class="setting-row">
+                        <label>Max File Upload Size</label>
+                        <select>
+                            <option>50 MB</option>
+                            <option>100 MB</option>
+                            <option>200 MB</option>
+                        </select>
+                    </div>
+                    <div class="setting-row">
+                        <label>Email Notifications</label>
+                        <input type="checkbox" checked>
+                    </div>
+                    <button class="save-settings-btn">Save System Settings</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Admin Panel • Music Hub &copy; 2024 • ENG IN 10/12/2005 10:50 PM</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

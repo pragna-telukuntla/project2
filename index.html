@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Hub - Discover Your Sound</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Backdrop -->
+    <div class="backdrop">
+        <!-- Symphony Text -->
+        <div class="symphony">Symphony</div>
+        
+        <!-- Vinyl and Gramophone -->
+        <div class="vinyl-container">
+            <div class="vinyl"></div>
+            <div class="gramophone"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">Music Hub</div>
+            <div class="user-actions">
+                <button id="loginBtn" class="btn back-btn" onclick="loadLoginPage()">Login</button>
+                <button id="signupBtn" class="btn user-btn" onclick="loadLoginPage()">Sign Up</button>
+                <button id="profileBtn" class="btn admin-btn" style="display:none" onclick="loadUserPage()">Profile</button>
+                <button id="logoutBtn" class="btn admin-btn" style="display:none">Logout</button>
+                <button class="btn admin-btn" onclick="loadAdminPage()">Admin</button>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <h1>Welcome,groovehead</h1>
+            <p>Discover songs from all over the world. Your perfect soundtrack awaits.</p>
+        </section>
+
+        <section class="categories">
+            <div class="category">
+                <h2>Pop Hits</h2>
+                <p>Latest chart-topping pop songs from around the globe. Feel the rhythm and energy of today's biggest stars.</p>
+                <div class="actions">
+                    <button class="play-btn">Play</button>
+                    <button class="download-btn">Download</button>
+                </div>
+            </div>
+            
+            <div class="category">
+                <h2>Jazz Vibes</h2>
+                <p>Smooth jazz tunes to relax and unwind. Perfect for cozy evenings and creative moments.</p>
+                <div class="actions">
+                    <button class="play-btn">Play</button>
+                    <button class="download-btn">Download</button>
+                </div>
+            </div>
+            
+            <div class="category">
+                <h2>Followood Beats</h2>
+                <p>Trending hip-hop and urban music. Stay updated with the latest street sounds and urban rhythms.</p>
+                <div class="actions">
+                    <button class="play-btn">Play</button>
+                    <button class="download-btn">Download</button>
+                </div>
+            </div>
+
+            <div class="category">
+                <h2>Rock Classics</h2>
+                <p>Timeless rock anthems that defined generations. From classic rock to modern alternative.</p>
+                <div class="actions">
+                    <button class="play-btn">Play</button>
+                    <button class="download-btn">Download</button>
+                </div>
+            </div>
+
+            <div class="category">
+                <h2>Electronic Waves</h2>
+                <p>Pulsating electronic beats and ambient sounds. Perfect for workouts and late-night sessions.</p>
+                <div class="actions">
+                    <button class="play-btn">Play</button>
+                    <button class="download-btn">Download</button>
+                </div>
+            </div>
+
+            <div class="category">
+                <h2>Acoustic Sessions</h2>
+                <p>Raw and intimate acoustic performances. Experience music in its purest form.</p>
+                <div class="actions">
+                    <button class="play-btn">Play</button>
+                    <button class="download-btn">Download</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-container">
+            <div class="search-box">
+                <input type="text" placeholder="Search for songs, artists, or albums...">
+            </div>
+        </section>
+
+        <footer>
+            <p>Music Hub &copy; 2024 • Discover Your Sound • ENG IN 10/12/2005 10:50 PM</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Profile - Music App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="profile-page">
+    <!-- Profile Info -->
+    <div class="profile-header">
+      <img src="user-avatar.jpg" alt="User Avatar" class="avatar">
+      <h1>John Doe</h1>
+      <p>@johndoe</p>
+    </div>
+
+    <!-- Liked Songs Section -->
+    <div class="favs-section">
+      <h2>Liked Songs</h2>
+      <ul id="favs-list">
+        <!-- JavaScript will insert liked songs here -->
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- Available Songs List -->
+<div class="library-add-section">
+  <h2>All Songs</h2>
+  <ul id="all-songs-list">
+    <!-- JS will populate songs here -->
+  </ul>
+</div>
+
+<!-- User's Library -->
+<div class="library-section">
+  <h2>Your Library</h2>
+  <ul id="library-list">
+    <!-- JS will populate user's library here -->
+  </ul>
+</div>
+
